@@ -1,0 +1,9 @@
+# Build output (tools/package.py) and the files gathered for a manual upload
+/dist/
+*.zip
+
+# Unedited screenshots (may show character names); only edited copies in media/screenshots are shared
+/media/screenshots/raw/
+
+# Made by the release workflow from CHANGELOG.md
+/RELEASE_NOTES.md

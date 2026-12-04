@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Quest Loot Sparkles
+## Notes: Brings back the sparkle on quest objects you can loot, with a switch to turn it on or off. /qls
+## Author: Havokzz
+## Version: @project-version@
+## X-License: All Rights Reserved
+## IconTexture: Interface\Icons\INV_Misc_Gem_Variety_01
+## Category: Quests
+## SavedVariables: QuestLootSparklesDB
+
+QuestLootSparkles.lua
